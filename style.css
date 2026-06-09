@@ -1,0 +1,174 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+:root{
+--primary:#2563eb;
+--secondary:#06b6d4;
+--dark:#111827;
+--light:#ffffff;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:#f5f5f5;
+}
+
+.navbar{
+position:fixed;
+top:0;
+width:100%;
+background:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+z-index:100;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:black;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+color:var(--primary);
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:4rem;
+background:linear-gradient(90deg,#2563eb,#06b6d4);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero p{
+margin-top:15px;
+font-size:1.2rem;
+}
+
+.movies{
+padding:80px 40px;
+}
+
+.movies h2{
+text-align:center;
+margin-bottom:40px;
+}
+
+.movie-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.contact{
+padding:80px 20px;
+}
+
+.contact h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,
+textarea{
+padding:15px;
+border:none;
+border-radius:10px;
+}
+
+input:focus,
+textarea:focus{
+outline:2px solid var(--primary);
+}
+
+button{
+padding:15px;
+border:none;
+border-radius:10px;
+background:var(--primary);
+color:white;
+cursor:pointer;
+}
+
+footer{
+background:#111827;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+.footer-links{
+margin:15px 0;
+}
+
+.footer-links a{
+color:white;
+margin:0 10px;
+text-decoration:none;
+}
+
+.footer-links a:hover{
+color:#06b6d4;
+}
+
+@media(max-width:768px){
+
+.movie-grid{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:2.5rem;
+}
+
+.navbar{
+flex-direction:column;
+gap:10px;
+}
+}
